@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/iamrohitchavda">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=61DAFB&center=true&vCenter=true&width=650&lines=React+%2B+TypeScript+up+front.+Node+%2B+Mongo+behind+it.;40%2B+production+bugs+fixed+%E2%80%94+nothing+teaches+faster.;Contributor+%40+Interledger+%C2%B7+Hacktoberfest+x3;I+build+conference+websites+for+free." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=61DAFB&center=true&vCenter=true&width=500&lines=React+%2B+TypeScript+up+front;Node+%2B+Mongo+behind+the+scenes;40%2B+production+bugs+fixed;Interledger+contributor;Free+conference+websites" alt="Full stack developer and open source contributor" width="500" />
   </a>
 </div>
 
@@ -46,16 +46,6 @@ later. Slower than a tutorial. Considerably more permanent.
 I came into this from a tier-3 college with no campus placements and no one in tech to ask. Free
 docs, free tooling and open communities are the only reason I got anywhere, so I put time back
 into them.
-
----
-
-## 🧊 My contributions, in 3D
-
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
-</div>
-
-<sub align="center">Regenerated every day by a GitHub Action. Yes, it's a real 3D render of my commit history.</sub>
 
 ---
 
@@ -112,18 +102,6 @@ what I do, and I've done it for every event I could.
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=iamrohitchavda&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="trophies" />
-</div>
-
----
-
-## 🐍 Watch my contributions get eaten
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamrohitchavda/iamrohitchavda/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamrohitchavda/iamrohitchavda/output/github-snake.svg" />
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/iamrohitchavda/iamrohitchavda/output/github-snake.svg" width="100%" />
-  </picture>
 </div>
 
 ---
